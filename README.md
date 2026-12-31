@@ -11,7 +11,8 @@ It is a single static page with no build step and no dependencies to install. Th
 | `index.html` | The whole page, with its CSS inline |
 | `img/` | Project pictures |
 | `CNAME` | The custom domain, used by GitHub Pages. Don't delete it |
-| `_config.yml` | Keeps this README off the public site |
+| `AGENTS.md` | Points coding agents to this README |
+| `_config.yml` | Keeps the Markdown files off the public site |
 
 ## Clone and work on it
 
