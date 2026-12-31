@@ -18,6 +18,8 @@ a{color:#0b3fd6}
 :focus-visible{outline:3px solid currentColor;outline-offset:3px}
 .project{display:grid;grid-template-columns:200px 1fr;gap:22px;margin-top:26px;align-items:start}
 .project img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.project.wide{grid-template-columns:1fr;gap:12px}
+.project.wide img{aspect-ratio:16/9}
 .project p{margin-top:4px}
 .logo{margin:44px 0 0;font:inherit;font-size:6.5px;line-height:1.18;width:max-content;max-width:100%;overflow:hidden}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:40px;padding-top:24px;border-top:1px dashed #737373}
@@ -29,8 +31,8 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;ma
 <h1>Litzinger Labs</h1>
 <p>Litzinger Labs specializes in solving problems with software and robotics solutions.</p>
 <h2>Projects</h2>
-<div class="project">
-  <img src="img/groundhog.jpg" alt="The robotic lawnmower on a driveway" width="720" height="480">
+<div class="project wide">
+  <a href="img/groundhog.jpg"><img src="img/groundhog.jpg" alt="The robotic lawnmower on a driveway, shown with its live map and telemetry" width="1600" height="900"></a>
   <div>
     <h3>Groundhog: Robotic Lawnmower</h3>
     <p>Groundhog is a slope-mower outfitted with special sensors and computers to enable autonomous mowing. <a href="https://youtu.be/PVDJYhuPGss">Watch it in action</a>.</p>
