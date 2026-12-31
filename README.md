@@ -23,7 +23,7 @@ python3 -m http.server 8000
 
 Open http://localhost:8000, edit `index.html`, and reload. Check a narrow (phone) width as well as a wide one.
 
-Project previews are 720×480 (3:2) JPEGs. Each project is one `<div class="project">` block in `index.html`; copy one to add another. `img/groundhog.jpg` is the full-size image that the Groundhog preview links to.
+Project previews are 720×480 (3:2) JPEGs. Each project is one `<div class="project">` block in `index.html`; copy one to add another. Clicking a preview opens the project's YouTube video if it has one, and otherwise the full-size picture (for example `img/map-full.jpg`).
 
 The repository and the site are public, so check new pictures for addresses, network details and other private information before committing them.
 
